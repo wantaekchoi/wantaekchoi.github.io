@@ -9,7 +9,7 @@
   },
   "security_txt": {
     "contact": "https://github.com/wantaekchoi",
-    "expires": "2026-12-31T00:00:00Z",
+    "expires": "2027-11-30T00:00:00Z",
     "preferred_languages": "ko, en",
     "canonical": "https://wantaekchoi.github.io/.well-known/security.txt"
   },
