@@ -1,11 +1,13 @@
 # wantaekchoi.github.io
 
-[한국어](README.ko.md) — my personal site: <https://wantaekchoi.github.io>
+[한국어](README.ko.md)
+
+My personal site: <https://wantaekchoi.github.io>
 
 The page itself is one hand-written `index.html`. Everything else under
 `.well-known/` and `credentials/` is rendered and signed by GitHub Actions on
-every push and once a week, from `config.json` and `badge.json`. Those files
-are not edited by hand.
+every push and once a day, from `config.json` and `badge.json`. Don't edit
+the generated files by hand.
 
 The contribution credential lists pull requests that upstream maintainers
 merged. The workflow re-checks authorship and merge status against the GitHub
